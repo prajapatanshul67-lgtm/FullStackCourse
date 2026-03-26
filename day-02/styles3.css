@@ -1,0 +1,8 @@
+button {
+    display: block;
+    color: #0f1419;
+    border: 1px solid #cfd9de;
+    padding: 8px 16px 8px 16px;
+    border-radius: 18px;
+    font-weight:bold;
+}

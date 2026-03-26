@@ -1,0 +1,13 @@
+body {
+    align-items: center;
+    display:flex;
+}
+
+
+#score-display {
+    width:100px;
+    color:red;
+}
+button {
+    color:red;
+}

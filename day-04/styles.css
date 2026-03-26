@@ -1,0 +1,19 @@
+
+@font-face {
+    src = url("assets/fonts.otf");
+    font-family: Nfont;
+}
+p {
+    font-family: Nfont;
+}
+h1 {
+    font-family: Nfont;
+}
+body {
+    text-align: center;
+    background: red;
+    color: white;
+    display: block;
+    font-size: 50px;
+    text-shadow: 5px -5px 5px black;
+}

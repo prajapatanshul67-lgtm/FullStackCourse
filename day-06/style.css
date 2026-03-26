@@ -1,0 +1,21 @@
+body {
+    text-align: center;
+    font-weight: bold;
+    background-image: url("images (1).jpeg");
+    color: black;
+    background-size:cover;
+}
+button {
+    padding: 5px 0px;
+    width:500px;
+    padding:5px 10px;
+    color: white;
+    font-weight: bold;
+    border-radius: 4px;
+    background: red;
+    width: 100px;
+    margin: 10px auto;
+}
+#increment-btn {
+    background: darkred;
+}
